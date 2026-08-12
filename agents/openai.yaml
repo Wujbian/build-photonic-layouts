@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Photonic Layouts"
+  short_description: "Build PDK-to-device-to-system photonic layouts"
+  default_prompt: "Use $build-photonic-layouts to design or review a gdsfactory layout from PDK primitives through device and system integration."
